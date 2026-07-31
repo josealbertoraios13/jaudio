@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/jaudio.dir/link.d CMakeFiles/jaudio.dir/src/main.c.o -o jaudio  -lasound

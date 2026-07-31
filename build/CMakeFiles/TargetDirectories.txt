@@ -1,0 +1,3 @@
+/media/jose-alberto/SS2.1/GitHub/C/JA-audio/build/CMakeFiles/jaudio.dir
+/media/jose-alberto/SS2.1/GitHub/C/JA-audio/build/CMakeFiles/edit_cache.dir
+/media/jose-alberto/SS2.1/GitHub/C/JA-audio/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/media/jose-alberto/SS2.1/GitHub/C/JA-audio/build",
+  "command": "/usr/bin/cc  -I/media/jose-alberto/SS2.1/GitHub/C/JA-audio/include -std=gnu17 -o CMakeFiles/jaudio.dir/src/main.c.o -c /media/jose-alberto/SS2.1/GitHub/C/JA-audio/src/main.c",
+  "file": "/media/jose-alberto/SS2.1/GitHub/C/JA-audio/src/main.c",
+  "output": "CMakeFiles/jaudio.dir/src/main.c.o"
+}
+]
