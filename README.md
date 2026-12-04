@@ -29,7 +29,7 @@ A lightweight Linux audio monitoring tool written entirely in **C** using the **
 ## Build
 
 ```bash
-git clone https://github.com/your-username/jaudio.git
+git clone https://github.com/josealbertoraios13/jaudio.git
 cd jaudio
 
 cmake -S . -B build
